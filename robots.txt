@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://superlative-sherbet-293cee.netlify.app/sitemap.xml

@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "a9d6f9f4f181f399c59eb9f238c59114"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/mrw",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mrw/index.html",
+        "type": "file",
+        "md5": "bb4e2c0949c1bf22561dca949c8dc7fe"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "7126a0c06f83c0070870e03ede674419"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "f245089e90c92fe4d3640b6de08b2a38"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "b6101ae76151d56008dd5181b030fc6d"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/qran.jpg",
+        "type": "file",
+        "md5": "13ce0df07614d95f86a03770ae7c7876"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/qran-2xl.jpg",
+        "type": "file",
+        "md5": "2ae4acf9242268616131ce6f6a90f5af"
+    },
+    {
+        "path": "/media/website/responsive/qran-lg.jpg",
+        "type": "file",
+        "md5": "2ae4acf9242268616131ce6f6a90f5af"
+    },
+    {
+        "path": "/media/website/responsive/qran-md.jpg",
+        "type": "file",
+        "md5": "3008f2f61df4da7be63b24e91bc75113"
+    },
+    {
+        "path": "/media/website/responsive/qran-sm.jpg",
+        "type": "file",
+        "md5": "062cea331680a44b7f822b813dbc3e44"
+    },
+    {
+        "path": "/media/website/responsive/qran-xl.jpg",
+        "type": "file",
+        "md5": "2ae4acf9242268616131ce6f6a90f5af"
+    },
+    {
+        "path": "/media/website/responsive/qran-xs.jpg",
+        "type": "file",
+        "md5": "ffa4ff77899a020f1480e977de41bddb"
+    },
+    {
+        "path": "online-quran-class-build-a-lifelong-habit-of-connecting-with-the-quran",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-class-build-a-lifelong-habit-of-connecting-with-the-quran/index.html",
+        "type": "file",
+        "md5": "6861f0fc0e934ceaa83cfe2502519f30"
+    },
+    {
+        "path": "online-quran-class-your-gateway-to-spiritual-knowledge-from-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-class-your-gateway-to-spiritual-knowledge-from-home/index.html",
+        "type": "file",
+        "md5": "61c89746bcd906e13ee0640e5f02c0a3"
+    },
+    {
+        "path": "online-quran-lessons-a-modern-path-to-spiritual-growth",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-lessons-a-modern-path-to-spiritual-growth/index.html",
+        "type": "file",
+        "md5": "6037546913c6af2ee29ce2d4362a979d"
+    },
+    {
+        "path": "online-quran-lessons-bridging-faith-and-technology-for-the-next-generation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-lessons-bridging-faith-and-technology-for-the-next-generation/index.html",
+        "type": "file",
+        "md5": "e5096c5535edeee068973f6b4697179c"
+    },
+    {
+        "path": "online-quran-lessons-learn-the-holy-quran-anytime-anywhere",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-lessons-learn-the-holy-quran-anytime-anywhere/index.html",
+        "type": "file",
+        "md5": "175b21ac258440d7fc57bb3f2d67c17b"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "c6fba6b65cd7d6a41ecd0945f55f5c96"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "51058347d327db11a7f80b978934a98e"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "8184f1fa2bfd6b65e30c512c77526df0"
+    }
+]
